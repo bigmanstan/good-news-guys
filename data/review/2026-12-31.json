@@ -1,0 +1,1006 @@
+{
+  "date": "2026-12-31",
+  "howTo": "Set \"decision\" to \"approve\" or \"reject\" for each item, then merge this PR. Approved stories are added to the digest for this date. Blank means skip.",
+  "items": [
+    {
+      "id": "bc980db2d9",
+      "decision": "",
+      "headline": "Richmond Hill rescue group a cat’s best friend",
+      "sourceName": "QNS",
+      "link": "https://qns.com/2026/12/richmond-hill-rescue-group-a-cats-best-friend/",
+      "positivity": 0.92,
+      "confidence": 1,
+      "why": "positivity 0.92 | confidence 1 | + friend, best, rescue, lovely, helping",
+      "story": {
+        "id": "bc980db2d9",
+        "headline": "Richmond Hill rescue group a cat’s best friend",
+        "summary": "Felicia Bownoth of Richmond Hill has been actively helping stray and feral cats for years. Last year she decided that was not quite enough, and formed The Lovely Beans, a nonprofit animal rescue operation that has already helped hundreds of felines with food, medical treatment and in many cases, foster or permanent homes.",
+        "sourceName": "QNS",
+        "sourceLink": "https://qns.com/2026/12/richmond-hill-rescue-group-a-cats-best-friend/",
+        "alsoCoveredBy": [],
+        "category": "health",
+        "region": "new-york",
+        "places": [],
+        "positivity": 0.92,
+        "readTime": 3,
+        "publishedAt": "2026-12-31T13:30:04.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://qns.com/wp-content/uploads/2026/12/Felicia-Bownoth.jpeg?quality=51&w=221",
+        "pinned": false,
+        "confidence": 1,
+        "why": "positivity 0.92 | confidence 1 | + friend, best, rescue, lovely, helping"
+      }
+    },
+    {
+      "id": "1737337242",
+      "decision": "",
+      "headline": "Jamaica nursing home resident Norma Rita Fox Odintz celebrates milestone 100th birthday",
+      "sourceName": "QNS",
+      "link": "https://qns.com/2026/12/norma-rita-fox-odintz-100th-birthday/",
+      "positivity": 0.82,
+      "confidence": 0.79,
+      "why": "positivity 0.82 | confidence 0.79 | + milestone, celebrates, reaching, celebrated",
+      "story": {
+        "id": "1737337242",
+        "headline": "Jamaica nursing home resident Norma Rita Fox Odintz celebrates milestone 100th birthday",
+        "summary": "A Jamaica nursing home celebrated the 100th birthday of resident Norma Rita Fox Odintz with a special party on Tuesday. Odintz, a resident at Margaret Tietz Nursing and Rehabilitation Center at 164-11 Chapin Pkwy. in Jamaica, was born in the Bronx on Dec. 16, 1926, but celebrated reaching a century on Dec.",
+        "sourceName": "QNS",
+        "sourceLink": "https://qns.com/2026/12/norma-rita-fox-odintz-100th-birthday/",
+        "alsoCoveredBy": [],
+        "category": "community",
+        "region": "new-york",
+        "places": [
+          {
+            "name": "The Bronx",
+            "lat": 40.8448,
+            "lon": -73.8648
+          }
+        ],
+        "positivity": 0.82,
+        "readTime": 1,
+        "publishedAt": "2026-12-31T16:45:27.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://qns.com/wp-content/uploads/2026/12/IMG_4050.jpeg?quality=51&w=384",
+        "pinned": false,
+        "confidence": 0.79,
+        "why": "positivity 0.82 | confidence 0.79 | + milestone, celebrates, reaching, celebrated"
+      }
+    },
+    {
+      "id": "bcd9bd1f0a",
+      "decision": "",
+      "headline": "Mark Carney is the most popular politician in Quebec; Pierre Poilievre ranks last",
+      "sourceName": "Cult MTL",
+      "link": "https://cultmtl.com/2026/12/mark-carney-is-the-most-popular-politician-in-quebec-pierre-poilievre-ranks-last/",
+      "positivity": 0.81,
+      "confidence": 0.78,
+      "why": "positivity 0.81 | confidence 0.78 | + popular, extends, popularity",
+      "story": {
+        "id": "bcd9bd1f0a",
+        "headline": "Mark Carney is the most popular politician in Quebec; Pierre Poilievre ranks last",
+        "summary": "\"Carney's popularity extends well beyond Liberal voters.\"",
+        "sourceName": "Cult MTL",
+        "sourceLink": "https://cultmtl.com/2026/12/mark-carney-is-the-most-popular-politician-in-quebec-pierre-poilievre-ranks-last/",
+        "alsoCoveredBy": [],
+        "category": "community",
+        "region": "montreal",
+        "places": [],
+        "positivity": 0.81,
+        "readTime": 1,
+        "publishedAt": "2026-12-29T17:51:24.000Z",
+        "digestDate": "2026-12-31",
+        "image": null,
+        "pinned": false,
+        "confidence": 0.78,
+        "why": "positivity 0.81 | confidence 0.78 | + popular, extends, popularity"
+      }
+    },
+    {
+      "id": "3e8bbf459b",
+      "decision": "",
+      "headline": "Toronto Life’s most popular Real Weddings of 2026",
+      "sourceName": "Toronto Life",
+      "link": "https://torontolife.com/style/most-popular-real-weddings-2026/",
+      "positivity": 0.78,
+      "confidence": 0.71,
+      "why": "positivity 0.78 | confidence 0.71 | + popular, celebration, landmark",
+      "story": {
+        "id": "3e8bbf459b",
+        "headline": "Toronto Life’s most popular Real Weddings of 2026",
+        "summary": "Every Real Wedding we published this year had something unique. Whether it was a low-key backyard party or a grandiose affair at an architectural landmark, each one reflected the individuality and tastes of the couple at its centre.",
+        "sourceName": "Toronto Life",
+        "sourceLink": "https://torontolife.com/style/most-popular-real-weddings-2026/",
+        "alsoCoveredBy": [],
+        "category": "community",
+        "region": "toronto",
+        "places": [],
+        "positivity": 0.78,
+        "readTime": 5,
+        "publishedAt": "2026-12-28T14:00:41.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://torontolife.mblycdn.com/uploads/tl/2026/12/06_BESTOF_REALWEDDINGS.jpg",
+        "pinned": false,
+        "confidence": 0.71,
+        "why": "positivity 0.78 | confidence 0.71 | + popular, celebration, landmark"
+      }
+    },
+    {
+      "id": "3341c066d9",
+      "decision": "",
+      "headline": "This breathtaking Montreal rooftop patio was named one of Canada's most romantic restaurants",
+      "sourceName": "MTL Blog",
+      "link": "https://www.mtlblog.com/montreal-rooftop-patio-named-among-canadas-most-romantic-restaurants",
+      "positivity": 0.82,
+      "confidence": 0.57,
+      "why": "positivity 0.82 | confidence 0.57 | + breathtaking, worth, enjoy, want, perfect, like, sweet, fresh, inspired, hard, top, sparkling, enjoyed, better, lively, delicious, chic, straight | - gray, cut",
+      "story": {
+        "id": "3341c066d9",
+        "headline": "This breathtaking Montreal rooftop patio was named one of Canada's most romantic restaurants",
+        "summary": "If you're looking for a date-night restaurant in Montreal that feels straight out of a romantic movie, this rooftop destination definitely deserves a spot on your list. Right in the heart of the city, you can visit a chic dining spot that offers dreamy views, delicious food and a cozy atmosphere that makes even an ordinary dinner feel like a special occasion.",
+        "sourceName": "MTL Blog",
+        "sourceLink": "https://www.mtlblog.com/montreal-rooftop-patio-named-among-canadas-most-romantic-restaurants",
+        "alsoCoveredBy": [],
+        "category": "space",
+        "region": "montreal",
+        "places": [
+          {
+            "name": "Old Montreal",
+            "lat": 45.5075,
+            "lon": -73.554
+          }
+        ],
+        "positivity": 0.82,
+        "readTime": 3,
+        "publishedAt": "2026-12-28T15:00:03.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://www.mtlblog.com/media-library/a-person-sitting-on-a-heated-patio-right-a-rooftop-patio-with-dining-domes.jpg?id=68943635&width=980",
+        "pinned": false,
+        "confidence": 0.57,
+        "why": "positivity 0.82 | confidence 0.57 | + breathtaking, worth, enjoy, want, perfect, like, sweet, fresh, inspired, hard, top, sparkling, enjoyed, better, lively, delicious, chic, straight | - gray, cut"
+      }
+    },
+    {
+      "id": "2ded99e5a6",
+      "decision": "",
+      "headline": "Once-controversial Canadian musician now awarded one of Canada’s top civilian honours",
+      "sourceName": "CP24",
+      "link": "https://www.cp24.com/news/entertainment/2026/12/31/once-controversial-canadian-musician-now-awarded-one-of-canadas-top-civilian-honours/",
+      "positivity": 0.81,
+      "confidence": 0.53,
+      "why": "positivity 0.81 | confidence 0.53 | + top, awarded | - controversial",
+      "story": {
+        "id": "2ded99e5a6",
+        "headline": "Once-controversial Canadian musician now awarded one of Canada’s top civilian honours",
+        "summary": "What once made Carole Pope a controversial figure in Canadian music has now earned her one of the country’s highest civilian honours.",
+        "sourceName": "CP24",
+        "sourceLink": "https://www.cp24.com/news/entertainment/2026/12/31/once-controversial-canadian-musician-now-awarded-one-of-canadas-top-civilian-honours/",
+        "alsoCoveredBy": [],
+        "category": "culture",
+        "region": "toronto",
+        "places": [],
+        "positivity": 0.81,
+        "readTime": 3,
+        "publishedAt": "2026-12-31T18:16:03.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://www.cp24.com/resizer/v2/VCAUV6TWJ3KCZNVV3GVVVB4TXI.jpg?auth=d8455cd40270eed62c2345061c209ebde3b940013491062c4fead050ce4fcf25&smart=true&width=1400&height=933",
+        "pinned": false,
+        "confidence": 0.53,
+        "why": "positivity 0.81 | confidence 0.53 | + top, awarded | - controversial"
+      }
+    },
+    {
+      "id": "54214bc30d",
+      "decision": "",
+      "headline": "Year in Review | Top real estate stories of 2026",
+      "sourceName": "QNS",
+      "link": "https://qns.com/2026/12/year-in-review-top-real-estate-stories-of-2026/",
+      "positivity": 0.73,
+      "confidence": 0.56,
+      "why": "positivity 0.73 | confidence 0.56 | + top, secure, notable",
+      "story": {
+        "id": "54214bc30d",
+        "headline": "Year in Review | Top real estate stories of 2026",
+        "summary": "As we look ahead to the new year, QNS is looking back at some of the biggest stories in 2026. Below are some of the top real estate stories throughout the year, including the securing of a loan for the construction of a new building, the acquisition of a notable property and more. Developers secure...",
+        "sourceName": "QNS",
+        "sourceLink": "https://qns.com/2026/12/year-in-review-top-real-estate-stories-of-2026/",
+        "alsoCoveredBy": [
+          {
+            "name": "Brooklyn Magazine",
+            "link": "https://www.bkmag.com/2026/12/31/brooklyn-magazine-top-15-stories-2026/"
+          }
+        ],
+        "category": "community",
+        "region": "new-york",
+        "places": [],
+        "positivity": 0.73,
+        "readTime": 3,
+        "publishedAt": "2026-12-31T16:00:17.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://qns.com/wp-content/uploads/2026/03/RentalRipoff1.jpg?quality=51&w=384",
+        "pinned": false,
+        "confidence": 0.56,
+        "why": "positivity 0.73 | confidence 0.56 | + top, secure, notable"
+      }
+    },
+    {
+      "id": "06836057f8",
+      "decision": "",
+      "headline": "Committing to be a better Chicagoan in 2027",
+      "sourceName": "Chicago Sun-Times",
+      "link": "https://chicago.suntimes.com/columnists/2026/12/30/chicago-2027-community-segregation-inequity-tonika-lewis-johnson-arionne-nettles",
+      "positivity": 0.78,
+      "confidence": 0.49,
+      "why": "positivity 0.78 | confidence 0.49 | + better, committing, love, creative, opportunities, empower, free, fan, want, appreciation, loving, like, responsibility, commitment, certain, expand, helps, caring, responsible, perfect, helping, donating, share, help, proudly, joke, dream, loves | - struggle, challenge, block, negative, limits, disrupt, dropped, no",
+      "story": {
+        "id": "06836057f8",
+        "headline": "Committing to be a better Chicagoan in 2027",
+        "summary": "No one loves this city more than a Chicagoan who moved away. That’s why I spent almost the entirety of my two years teaching at my alma mater Florida A&M University — a dream job — talking about my home every day. My students would joke about it.",
+        "sourceName": "Chicago Sun-Times",
+        "sourceLink": "https://chicago.suntimes.com/columnists/2026/12/30/chicago-2027-community-segregation-inequity-tonika-lewis-johnson-arionne-nettles",
+        "alsoCoveredBy": [],
+        "category": "community",
+        "region": "chicago",
+        "places": [
+          {
+            "name": "Englewood",
+            "lat": 41.7798,
+            "lon": -87.6455
+          },
+          {
+            "name": "Rogers Park",
+            "lat": 42.0105,
+            "lon": -87.6696
+          }
+        ],
+        "positivity": 0.78,
+        "readTime": 3,
+        "publishedAt": "2026-12-30T12:00:00.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://cst.brightspotcdn.com/dims4/default/9c7d5c8/2147483647/strip/true/crop/3000x2000+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0f%2Fb6%2F35dab5794222ad3fefb99f5360f1%2Fgivingtues-261129-9.jpg",
+        "pinned": false,
+        "confidence": 0.49,
+        "why": "positivity 0.78 | confidence 0.49 | + better, committing, love, creative, opportunities, empower, free, fan, want, appreciation, loving, like, responsibility, commitment, certain, expand, helps, caring, responsible, perfect, helping, donating, share, help, proudly, joke, dream, loves | - struggle, challenge, block, negative, limits, disrupt, dropped, no"
+      }
+    },
+    {
+      "id": "19713a7df3",
+      "decision": "",
+      "headline": "$5.8M City Council investment will help Brooklyn Ballet grow in East Flatbush",
+      "sourceName": "Brooklyn Paper",
+      "link": "https://www.brooklynpaper.com/brooklyn-ballet-east-flatbush-expansion-city-council-funding/",
+      "positivity": 0.69,
+      "confidence": 0.48,
+      "why": "positivity 0.69 | confidence 0.48 | + help, support, celebrated, backed",
+      "story": {
+        "id": "19713a7df3",
+        "headline": "$5.8M City Council investment will help Brooklyn Ballet grow in East Flatbush",
+        "summary": "Brooklyn Ballet is preparing to bring dance education and professional training to more young people across the borough with a new campus in East Flatbush, backed by $5.8 million in City Council funding. Council Speaker Julie Menin and Council Member Rita Joseph celebrated the investment on Dec.",
+        "sourceName": "Brooklyn Paper",
+        "sourceLink": "https://www.brooklynpaper.com/brooklyn-ballet-east-flatbush-expansion-city-council-funding/",
+        "alsoCoveredBy": [],
+        "category": "community",
+        "region": "new-york",
+        "places": [
+          {
+            "name": "Brooklyn",
+            "lat": 40.6782,
+            "lon": -73.9442
+          }
+        ],
+        "positivity": 0.69,
+        "readTime": 4,
+        "publishedAt": "2026-12-31T15:45:54.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://www.brooklynpaper.com/wp-content/uploads/2026/12/55716305341_54e4876556_k.jpg?quality=51&w=384",
+        "pinned": false,
+        "confidence": 0.48,
+        "why": "positivity 0.69 | confidence 0.48 | + help, support, celebrated, backed"
+      }
+    },
+    {
+      "id": "c307c0358b",
+      "decision": "",
+      "headline": "We asked our readers where to get the best breakfast sandwich in Vancouver",
+      "sourceName": "Daily Hive",
+      "link": "https://dailyhive.com/vancouver/best-breakfast-sandwich-vancouver",
+      "positivity": 0.73,
+      "confidence": 0.41,
+      "why": "positivity 0.73 | confidence 0.41 | + best, easy, sweet, shared, recommend, reaches, good, fantastic, want, fond, like, worth, enjoyed, delicious, supreme, reached, yes, excited, comfort, favourites, gem, great, recommended, beloved, enjoy, better | - hungry, moody, hard, block, wrong, no, difficult",
+      "story": {
+        "id": "c307c0358b",
+        "headline": "We asked our readers where to get the best breakfast sandwich in Vancouver",
+        "summary": "What makes a good breakfast sandwich? That’s a difficult question to answer. The purists would say that there’s nothing better than a bacon, egg, and cheese on an English muffin, while others are in search of something more luxurious, like a croissant piled high with pork belly and avocado.",
+        "sourceName": "Daily Hive",
+        "sourceLink": "https://dailyhive.com/vancouver/best-breakfast-sandwich-vancouver",
+        "alsoCoveredBy": [],
+        "category": "community",
+        "region": "vancouver",
+        "places": [
+          {
+            "name": "Surrey",
+            "lat": 49.1913,
+            "lon": -122.849
+          }
+        ],
+        "positivity": 0.73,
+        "readTime": 3,
+        "publishedAt": "2026-12-30T14:30:35.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/06/This-is-the-kind-of-sandwich-that-shows-no-judgment.-Did-you-sleep-in-and-miss-brunch-And-also-l-2.jpg?format=auto",
+        "pinned": false,
+        "confidence": 0.41,
+        "why": "positivity 0.73 | confidence 0.41 | + best, easy, sweet, shared, recommend, reaches, good, fantastic, want, fond, like, worth, enjoyed, delicious, supreme, reached, yes, excited, comfort, favourites, gem, great, recommended, beloved, enjoy, better | - hungry, moody, hard, block, wrong, no, difficult"
+      }
+    },
+    {
+      "id": "1d5775298d",
+      "decision": "",
+      "headline": "This small town near Calgary ranked among the world's best places to visit in 2027",
+      "sourceName": "Narcity Calgary",
+      "link": "https://www.narcity.com/calgary/small-town-near-calgary-worlds-best-places-to-visit-2027",
+      "positivity": 0.71,
+      "confidence": 0.38,
+      "why": "positivity 0.71 | confidence 0.38 | + best, please, carefully, support, worth, grand, top, natural, beautiful, easy, attractions, like | - no, cut",
+      "story": {
+        "id": "1d5775298d",
+        "headline": "This small town near Calgary ranked among the world's best places to visit in 2027",
+        "summary": "If you're still working on your 2027 travel bucket list, one of the best places in the world to visit is this small town in Alberta. U.S. News has released its ranking of the 30 World's Best Places to Visit in 2027, and Banff landed in 27th place.",
+        "sourceName": "Narcity Calgary",
+        "sourceLink": "https://www.narcity.com/calgary/small-town-near-calgary-worlds-best-places-to-visit-2027",
+        "alsoCoveredBy": [],
+        "category": "tech",
+        "region": "calgary",
+        "places": [
+          {
+            "name": "Banff",
+            "lat": 51.1784,
+            "lon": -115.5708
+          }
+        ],
+        "positivity": 0.71,
+        "readTime": 3,
+        "publishedAt": "2026-12-30T15:46:44.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://www.narcity.com/media-library/traveler-poses-beside-an-ice-castle-right-snowy-mountain-town-glows-at-sunset-beside-it.jpg?id=69049369&width=980",
+        "pinned": false,
+        "confidence": 0.38,
+        "why": "positivity 0.71 | confidence 0.38 | + best, please, carefully, support, worth, grand, top, natural, beautiful, easy, attractions, like | - no, cut"
+      }
+    },
+    {
+      "id": "6d34e4dc9e",
+      "decision": "",
+      "headline": "Stoecker, Williams and Offiah honoured in New Year list",
+      "sourceName": "BBC News",
+      "link": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
+      "positivity": 0.72,
+      "confidence": 0.36,
+      "why": "positivity 0.72 | confidence 0.36 | + honoured, gold",
+      "story": {
+        "id": "6d34e4dc9e",
+        "headline": "Stoecker, Williams and Offiah honoured in New Year list",
+        "summary": "Winter Olympic gold medallist Tabby Stoecker is given an MBE, ex-footballer Fara Williams an OBE and rugby legend Martin Offiah a CBE.",
+        "sourceName": "BBC News",
+        "sourceLink": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
+        "alsoCoveredBy": [],
+        "category": "community",
+        "region": "london",
+        "places": [],
+        "positivity": 0.72,
+        "readTime": 3,
+        "publishedAt": "2026-12-30T22:31:28.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af6f/live/969287a0-03c6-11f2-857b-116d6e26972c.png",
+        "pinned": false,
+        "confidence": 0.36,
+        "why": "positivity 0.72 | confidence 0.36 | + honoured, gold"
+      }
+    },
+    {
+      "id": "3981c2a7ff",
+      "decision": "",
+      "headline": "South Pacific islands first to welcome 2027, as fireworks light up Auckland and Sydney",
+      "sourceName": "CP24",
+      "link": "https://www.cp24.com/news/world/2026/12/31/south-pacific-islands-first-to-welcome-2027-as-fireworks-light-up-auckland-and-sydney/",
+      "positivity": 0.72,
+      "confidence": 0.36,
+      "why": "positivity 0.72 | confidence 0.36 | + welcome, celebrations",
+      "story": {
+        "id": "3981c2a7ff",
+        "headline": "South Pacific islands first to welcome 2027, as fireworks light up Auckland and Sydney",
+        "summary": "Auckland in New Zealand and Sydney in Australia became the first major cities in the world to welcome 2027, setting the stage for New Year celebrations across the globe.",
+        "sourceName": "CP24",
+        "sourceLink": "https://www.cp24.com/news/world/2026/12/31/south-pacific-islands-first-to-welcome-2027-as-fireworks-light-up-auckland-and-sydney/",
+        "alsoCoveredBy": [],
+        "category": "community",
+        "region": "toronto",
+        "places": [],
+        "positivity": 0.72,
+        "readTime": 3,
+        "publishedAt": "2026-12-31T19:21:57.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://www.cp24.com/resizer/v2/CRSUHSOMBWXYQVOYODN24WCUMY.jpg?auth=b4b0e4e2c4f48b7e10d10af0da9932967f19df1fcf7073613ee4239295cf0f71&smart=true&width=1400&height=933",
+        "pinned": false,
+        "confidence": 0.36,
+        "why": "positivity 0.72 | confidence 0.36 | + welcome, celebrations"
+      }
+    },
+    {
+      "id": "2cce1f7f59",
+      "decision": "",
+      "headline": "Our top 4 most anticipated restaurants opening in 2027",
+      "sourceName": "Daily Hive",
+      "link": "https://dailyhive.com/vancouver/vancouver-restaurants-opening-2027",
+      "positivity": 0.71,
+      "confidence": 0.36,
+      "why": "positivity 0.71 | confidence 0.36 | + top, like, popular, love, big, playful, inspired, pleasant, best, shared, amazing, expand, inspiration, exciting, lucky, help | - hungry, block",
+      "story": {
+        "id": "2cce1f7f59",
+        "headline": "Our top 4 most anticipated restaurants opening in 2027",
+        "summary": "We can’t help it: it’s not even 2027 yet, and we’re already looking ahead at what’s coming down the pipeline for Metro Vancouver. Lucky for us, there are plenty of exciting things to eat and drink in the new year. That’s why we decided to round up our top four most anticipated concepts coming to our neck of the woods.",
+        "sourceName": "Daily Hive",
+        "sourceLink": "https://dailyhive.com/vancouver/vancouver-restaurants-opening-2027",
+        "alsoCoveredBy": [],
+        "category": "space",
+        "region": "vancouver",
+        "places": [
+          {
+            "name": "West End",
+            "lat": 49.2857,
+            "lon": -123.134
+          },
+          {
+            "name": "Burnaby",
+            "lat": 49.2488,
+            "lon": -122.9805
+          },
+          {
+            "name": "Granville Island",
+            "lat": 49.2712,
+            "lon": -123.134
+          }
+        ],
+        "positivity": 0.71,
+        "readTime": 3,
+        "publishedAt": "2026-12-31T17:00:03.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/12/BAR-FRONT1-2.jpeg?format=auto",
+        "pinned": false,
+        "confidence": 0.36,
+        "why": "positivity 0.71 | confidence 0.36 | + top, like, popular, love, big, playful, inspired, pleasant, best, shared, amazing, expand, inspiration, exciting, lucky, help | - hungry, block"
+      }
+    },
+    {
+      "id": "4eb8946256",
+      "decision": "",
+      "headline": "Where to get the best New Year’s Eve takeout feasts and party platters in Toronto",
+      "sourceName": "Streets of Toronto",
+      "link": "https://streetsoftoronto.com/food/restaurants/where-to-get-the-best-new-years-eve-takeout-feasts-and-party-platters-in-toronto/",
+      "positivity": 0.71,
+      "confidence": 0.34,
+      "why": "positivity 0.71 | confidence 0.34 | + best, festive",
+      "story": {
+        "id": "4eb8946256",
+        "headline": "Where to get the best New Year’s Eve takeout feasts and party platters in Toronto",
+        "summary": "New Year’s Eve doesn’t have to mean crowded bars or a freezing wait for a ride home. Toronto restaurants are making staying in a little more festive with family-style spreads, and ready-to-eat feasts. Here are five local spots to order from if you’re ringing in 2027 from the couch.",
+        "sourceName": "Streets of Toronto",
+        "sourceLink": "https://streetsoftoronto.com/food/restaurants/where-to-get-the-best-new-years-eve-takeout-feasts-and-party-platters-in-toronto/",
+        "alsoCoveredBy": [],
+        "category": "community",
+        "region": "toronto",
+        "places": [],
+        "positivity": 0.71,
+        "readTime": 2,
+        "publishedAt": "2026-12-30T18:30:38.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://streetsoftoronto.com/wp-content/uploads/2026/12/SnapInsta-Ai_3449786731640278311-1024x640.webp",
+        "pinned": false,
+        "confidence": 0.34,
+        "why": "positivity 0.71 | confidence 0.34 | + best, festive"
+      }
+    },
+    {
+      "id": "9b072900b5",
+      "decision": "",
+      "headline": "‘An optimistic future’: Canadian astronaut reflects on 2027 from 400 km straight up",
+      "sourceName": "CityNews Toronto",
+      "link": "https://toronto.citynews.ca/2026/12/31/an-optimistic-future-canadian-astronaut-reflects-on-2027-from-400-km-straight-up/",
+      "positivity": 0.7,
+      "confidence": 0.34,
+      "why": "positivity 0.7 | confidence 0.34 | + straight, optimistic, aboard | - challenge",
+      "story": {
+        "id": "9b072900b5",
+        "headline": "‘An optimistic future’: Canadian astronaut reflects on 2027 from 400 km straight up",
+        "summary": "Canadian astronaut Joshua Kutryk is entering the new year with a new challenge: shaving his beard aboard the International Space Station.",
+        "sourceName": "CityNews Toronto",
+        "sourceLink": "https://toronto.citynews.ca/2026/12/31/an-optimistic-future-canadian-astronaut-reflects-on-2027-from-400-km-straight-up/",
+        "alsoCoveredBy": [
+          {
+            "name": "CP24",
+            "link": "https://www.cp24.com/news/canada/2026/12/31/an-optimistic-future-canadian-astronaut-reflects-on-2027-from-400-km-straight-up/"
+          },
+          {
+            "name": "CityNews Calgary",
+            "link": "https://calgary.citynews.ca/2026/12/31/an-optimistic-future-canadian-astronaut-reflects-on-2027-from-400-km-straight-up/"
+          },
+          {
+            "name": "CityNews Vancouver",
+            "link": "https://vancouver.citynews.ca/2026/12/31/an-optimistic-future-canadian-astronaut-reflects-on-2027-from-400-km-straight-up/"
+          },
+          {
+            "name": "CityNews Ottawa",
+            "link": "https://ottawa.citynews.ca/2026/12/31/an-optimistic-future-canadian-astronaut-reflects-on-2027-from-400-km-straight-up/"
+          },
+          {
+            "name": "Rocky Mountain Outlook",
+            "link": "https://www.rmoutlook.com/beyond-local/an-optimistic-future-canadian-astronaut-reflects-on-2027-from-400-km-straight-up-13184250"
+          },
+          {
+            "name": "Cochrane Today",
+            "link": "https://www.cochraneeagle.ca/beyond-local/an-optimistic-future-canadian-astronaut-reflects-on-2027-from-400-km-straight-up-13184250"
+          },
+          {
+            "name": "Airdrie Today",
+            "link": "https://www.airdriecityview.com/beyond-local/an-optimistic-future-canadian-astronaut-reflects-on-2027-from-400-km-straight-up-13184250"
+          }
+        ],
+        "category": "space",
+        "region": null,
+        "places": [],
+        "positivity": 0.7,
+        "readTime": 4,
+        "publishedAt": "2026-12-31T09:00:16.000Z",
+        "digestDate": "2026-12-31",
+        "image": null,
+        "pinned": false,
+        "confidence": 0.34,
+        "why": "positivity 0.7 | confidence 0.34 | + straight, optimistic, aboard | - challenge"
+      }
+    },
+    {
+      "id": "6379035546",
+      "decision": "",
+      "headline": "Meet some of the therapy dogs bringing smiles to others inside St. Boniface Hospital",
+      "sourceName": "CP24",
+      "link": "https://www.cp24.com/news/canada/2026/12/31/meet-some-of-the-therapy-dogs-bringing-smiles-to-others-inside-st-boniface-hospital/",
+      "positivity": 0.7,
+      "confidence": 0.34,
+      "why": "positivity 0.7 | confidence 0.34 | + smiles, welcome",
+      "story": {
+        "id": "6379035546",
+        "headline": "Meet some of the therapy dogs bringing smiles to others inside St. Boniface Hospital",
+        "summary": "The pitter-patter of a dog's footsteps is a welcome sound inside St. Boniface Hospital.",
+        "sourceName": "CP24",
+        "sourceLink": "https://www.cp24.com/news/canada/2026/12/31/meet-some-of-the-therapy-dogs-bringing-smiles-to-others-inside-st-boniface-hospital/",
+        "alsoCoveredBy": [],
+        "category": "health",
+        "region": "toronto",
+        "places": [],
+        "positivity": 0.7,
+        "readTime": 3,
+        "publishedAt": "2026-12-31T15:00:00.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://www.cp24.com/resizer/v2/XHQPV4YUMVEJRKWHAFEKHZGVLU.jpg?auth=a71fdc9877244f059ec3c740d7e03e20a1e98bfd2bacac756b1e1145fc5dfcbe&smart=true&width=1920&height=1080",
+        "pinned": false,
+        "confidence": 0.34,
+        "why": "positivity 0.7 | confidence 0.34 | + smiles, welcome"
+      }
+    },
+    {
+      "id": "3ebb3e3c32",
+      "decision": "",
+      "headline": "Henry, Noah, Ellie most popular baby names in Maritimes for 2026",
+      "sourceName": "CP24",
+      "link": "https://www.cp24.com/news/canada/2026/12/31/henry-noah-ellie-most-popular-baby-names-in-maritimes-for-2026/",
+      "positivity": 0.79,
+      "confidence": 0.24,
+      "why": "positivity 0.79 | confidence 0.24 | + popular",
+      "story": {
+        "id": "3ebb3e3c32",
+        "headline": "Henry, Noah, Ellie most popular baby names in Maritimes for 2026",
+        "summary": "Henry, Noah and Ellie are the most popular baby names in Nova Scotia, New Brunswick and P.E.I., respectively, for 2026.",
+        "sourceName": "CP24",
+        "sourceLink": "https://www.cp24.com/news/canada/2026/12/31/henry-noah-ellie-most-popular-baby-names-in-maritimes-for-2026/",
+        "alsoCoveredBy": [],
+        "category": "community",
+        "region": "toronto",
+        "places": [],
+        "positivity": 0.79,
+        "readTime": 3,
+        "publishedAt": "2026-12-31T20:29:41.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://www.cp24.com/resizer/v2/H2QUZXCA6XGU3IMX56ILFRS2BA.jpg?auth=d9053546abad09abba7ab0289eb8d68b93bc1525de4061001847662befa01142&smart=true&width=1020&height=574",
+        "pinned": false,
+        "confidence": 0.24,
+        "why": "positivity 0.79 | confidence 0.24 | + popular"
+      }
+    },
+    {
+      "id": "e9c7001226",
+      "decision": "",
+      "headline": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+      "sourceName": "Phys.org",
+      "link": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+      "positivity": 0.7,
+      "confidence": 0.33,
+      "why": "positivity 0.7 | confidence 0.33 | + sweet, sweeter",
+      "story": {
+        "id": "e9c7001226",
+        "headline": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+        "summary": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table sugar.",
+        "sourceName": "Phys.org",
+        "sourceLink": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+        "alsoCoveredBy": [],
+        "category": "science",
+        "region": null,
+        "places": [],
+        "positivity": 0.7,
+        "readTime": 3,
+        "publishedAt": "2026-12-31T16:00:01.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/much-sweeter-than-suga.jpg",
+        "pinned": false,
+        "confidence": 0.33,
+        "why": "positivity 0.7 | confidence 0.33 | + sweet, sweeter"
+      }
+    },
+    {
+      "id": "072e4c8b51",
+      "decision": "",
+      "headline": "Canada's top diplomat and her American counterpart discuss U.S. airstrikes on Cuba",
+      "sourceName": "CP24",
+      "link": "https://www.cp24.com/news/canada/2026/12/31/canadas-top-diplomat-and-her-american-counterpart-discuss-us-airstrikes-on-cuba/",
+      "positivity": 0.7,
+      "confidence": 0.33,
+      "why": "positivity 0.7 | confidence 0.33 | + top, united",
+      "story": {
+        "id": "072e4c8b51",
+        "headline": "Canada's top diplomat and her American counterpart discuss U.S. airstrikes on Cuba",
+        "summary": "Canada’s foreign affairs minister says she spoke with the United States’ top diplomat Wednesday and reiterated Ottawa’s position on Cuba and the American airstrikes on Havana.",
+        "sourceName": "CP24",
+        "sourceLink": "https://www.cp24.com/news/canada/2026/12/31/canadas-top-diplomat-and-her-american-counterpart-discuss-us-airstrikes-on-cuba/",
+        "alsoCoveredBy": [
+          {
+            "name": "CityNews Toronto",
+            "link": "https://toronto.citynews.ca/2026/12/31/canadas-top-diplomat-and-her-american-counterpart-discuss-u-s-airstrikes-on-cuba/"
+          },
+          {
+            "name": "CityNews Calgary",
+            "link": "https://calgary.citynews.ca/2026/12/31/canadas-top-diplomat-and-her-american-counterpart-discuss-u-s-airstrikes-on-cuba/"
+          },
+          {
+            "name": "CityNews Vancouver",
+            "link": "https://vancouver.citynews.ca/2026/12/31/canadas-top-diplomat-and-her-american-counterpart-discuss-u-s-airstrikes-on-cuba/"
+          },
+          {
+            "name": "CityNews Ottawa",
+            "link": "https://ottawa.citynews.ca/2026/12/31/canadas-top-diplomat-and-her-american-counterpart-discuss-u-s-airstrikes-on-cuba/"
+          }
+        ],
+        "category": "community",
+        "region": null,
+        "places": [],
+        "positivity": 0.7,
+        "readTime": 3,
+        "publishedAt": "2026-12-31T15:50:52.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://www.cp24.com/resizer/v2/WYIDGU6323OBC7XP4FRLWC6JBE.jpg?auth=d70b551b3988107539b9f5a709d697f5e0898f3ffa8e3108412d8199b12748ca&smart=true&width=1400&height=933",
+        "pinned": false,
+        "confidence": 0.33,
+        "why": "positivity 0.7 | confidence 0.33 | + top, united"
+      }
+    },
+    {
+      "id": "ca0ecf4121",
+      "decision": "",
+      "headline": "Druski caps off banner year with New Year’s Eve hosting gig in Chicago: ‘The city loves me’",
+      "sourceName": "Chicago Sun-Times",
+      "link": "https://chicago.suntimes.com/arts-and-culture/2026/12/30/druski-chicago-new-years-eve",
+      "positivity": 0.69,
+      "confidence": 0.34,
+      "why": "positivity 0.69 | confidence 0.34 | + loves, like, excited, supportive, super, united, chance, hopes, spark, engage, inspired, courtesy, praise, god, interesting, talent, growing, hope, capable, enjoyed, success, award, win, awards, celebration, launched, notable, big, popular | - screaming, cry, outrage, afraid, fake, rob, drunk, alone, controversial, hard",
+      "story": {
+        "id": "ca0ecf4121",
+        "headline": "Druski caps off banner year with New Year’s Eve hosting gig in Chicago: ‘The city loves me’",
+        "summary": "Popular internet comedian Druski is in rehearsals at Navy Pier for his next big hosting gig, but don’t expect to catch a glimpse of him exploring the grounds or riding the Ferris wheel. “It’s a little too cold to be sightseeing,” he said. “The wind is blowing too hard over here near the water.",
+        "sourceName": "Chicago Sun-Times",
+        "sourceLink": "https://chicago.suntimes.com/arts-and-culture/2026/12/30/druski-chicago-new-years-eve",
+        "alsoCoveredBy": [],
+        "category": "environment",
+        "region": "chicago",
+        "places": [
+          {
+            "name": "Streeterville",
+            "lat": 41.8925,
+            "lon": -87.62
+          }
+        ],
+        "positivity": 0.69,
+        "readTime": 3,
+        "publishedAt": "2026-12-30T23:04:00.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://cst.brightspotcdn.com/dims4/default/266f50e/2147483647/strip/true/crop/5000x4000+0+0/resize/840x672!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2F5e%2Feed617bf4862aafd5db7341a9db5%2F2307948074.jpg",
+        "pinned": false,
+        "confidence": 0.34,
+        "why": "positivity 0.69 | confidence 0.34 | + loves, like, excited, supportive, super, united, chance, hopes, spark, engage, inspired, courtesy, praise, god, interesting, talent, growing, hope, capable, enjoyed, success, award, win, awards, celebration, launched, notable, big, popular | - screaming, cry, outrage, afraid, fake, rob, drunk, alone, controversial, hard"
+      }
+    },
+    {
+      "id": "b30eb3cd1a",
+      "decision": "",
+      "headline": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
+      "sourceName": "The Guardian Science",
+      "link": "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast",
+      "positivity": 0.69,
+      "confidence": 0.33,
+      "why": "positivity 0.69 | confidence 0.33 | + best, spark, like | - problem",
+      "story": {
+        "id": "b30eb3cd1a",
+        "headline": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
+        "summary": "Why is it like something to be ourselves and how do physical processes create our subjective experience? These questions get to the heart of the knotty problem of consciousness, and they provided the spark for the latest book from award-winning author and journalist Michael Pollan.",
+        "sourceName": "The Guardian Science",
+        "sourceLink": "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast",
+        "alsoCoveredBy": [],
+        "category": "science",
+        "region": null,
+        "places": [],
+        "positivity": 0.69,
+        "readTime": 3,
+        "publishedAt": "2026-12-31T05:00:41.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://i.guim.co.uk/img/media/33da76068c7ef0751e582a1edd27000a2d1070aa/1162_0_4374_3500/master/4374.jpg?width=140&quality=85&auto=format&fit=max&s=7a84090236af70e824591dadd122ee81",
+        "pinned": false,
+        "confidence": 0.33,
+        "why": "positivity 0.69 | confidence 0.33 | + best, spark, like | - problem"
+      }
+    },
+    {
+      "id": "0c5c05df34",
+      "decision": "",
+      "headline": "Comfort Station One in St. Petersburg, Florida",
+      "sourceName": "Atlas Obscura",
+      "link": "https://www.atlasobscura.com/places/comfort-station-one",
+      "positivity": 0.69,
+      "confidence": 0.33,
+      "why": "positivity 0.69 | confidence 0.33 | + comfort, clear, easy, rise, better, responsible, awarded, boosting, support | - troubled, stall, empty, ghost, escape, myth, dispute, controversy",
+      "story": {
+        "id": "0c5c05df34",
+        "headline": "Comfort Station One in St. Petersburg, Florida",
+        "summary": "When it comes to public amenities in support of boosting tourism, St. Petersburg doesn't always get it right (cough, green bench controversy, cough), but when it does, the results can be spectacular.",
+        "sourceName": "Atlas Obscura",
+        "sourceLink": "https://www.atlasobscura.com/places/comfort-station-one",
+        "alsoCoveredBy": [],
+        "category": "culture",
+        "region": null,
+        "places": [],
+        "positivity": 0.69,
+        "readTime": 3,
+        "publishedAt": "2026-12-30T21:46:00.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://img.atlasobscura.com/_FtqbrTQlYrLpf7UvmcOKU1n_KT3F26oGzFEt2D88yc/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy82NDVm/NWJiZS01YTI4LTQy/M2QtYWY0Yy03NGNh/MGI2ODg5MTgyODMy/OTQ1MjZjNGMyMjAz/NThfSU1HXzYzMzMu/SlBH.jpg",
+        "pinned": false,
+        "confidence": 0.33,
+        "why": "positivity 0.69 | confidence 0.33 | + comfort, clear, easy, rise, better, responsible, awarded, boosting, support | - troubled, stall, empty, ghost, escape, myth, dispute, controversy"
+      }
+    },
+    {
+      "id": "05b2a675b0",
+      "decision": "",
+      "headline": "Hamza & Madina Halal Food opens eatery in Rego Park",
+      "sourceName": "QNS",
+      "link": "https://qns.com/2026/12/hamza-and-madina-rego-park/",
+      "positivity": 0.65,
+      "confidence": 0.37,
+      "why": "positivity 0.65 | confidence 0.37 | + opens, grand, celebrated",
+      "story": {
+        "id": "05b2a675b0",
+        "headline": "Hamza & Madina Halal Food opens eatery in Rego Park",
+        "summary": "Residents of Rego Park now have a new option for a casual, local meal out — at a decades-old, family-owned halal eatery. Owners of Hamza & Madina Halal Food celebrated the grand opening of their new location at 63-104 Woodhaven Blvd. on Dec. 16, alongside business leaders and representatives of area elected officials.",
+        "sourceName": "QNS",
+        "sourceLink": "https://qns.com/2026/12/hamza-and-madina-rego-park/",
+        "alsoCoveredBy": [],
+        "category": "community",
+        "region": "new-york",
+        "places": [],
+        "positivity": 0.65,
+        "readTime": 1,
+        "publishedAt": "2026-12-31T14:15:11.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://qns.com/wp-content/uploads/2026/12/rego-park-grand-opening-photo-121626.jpg?quality=51&w=384",
+        "pinned": false,
+        "confidence": 0.37,
+        "why": "positivity 0.65 | confidence 0.37 | + opens, grand, celebrated"
+      }
+    },
+    {
+      "id": "74f5fe783a",
+      "decision": "",
+      "headline": "The best new science-fiction books of January 2027",
+      "sourceName": "New Scientist",
+      "link": "https://www.newscientist.com/article/2605544-the-best-new-science-fiction-books-of-january-2027/",
+      "positivity": 0.73,
+      "confidence": 0.27,
+      "why": "positivity 0.73 | confidence 0.27 | + best | - fight",
+      "story": {
+        "id": "74f5fe783a",
+        "headline": "The best new science-fiction books of January 2027",
+        "summary": "Fight Club author Chuck Palahniuk ventures into science fiction in January, but there are plenty of other sci-fi treats on offer this month as well, says Alison Flood…",
+        "sourceName": "New Scientist",
+        "sourceLink": "https://www.newscientist.com/article/2605544-the-best-new-science-fiction-books-of-january-2027/",
+        "alsoCoveredBy": [],
+        "category": "science",
+        "region": null,
+        "places": [],
+        "positivity": 0.73,
+        "readTime": 4,
+        "publishedAt": "2026-12-31T09:00:00.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324527017.jpg",
+        "pinned": false,
+        "confidence": 0.27,
+        "why": "positivity 0.73 | confidence 0.27 | + best | - fight"
+      }
+    },
+    {
+      "id": "e26d74fc19",
+      "decision": "",
+      "headline": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "sourceName": "BBC News World",
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "positivity": 0.68,
+      "confidence": 0.32,
+      "why": "positivity 0.68 | confidence 0.32 | + tribute, inspired | - forced",
+      "story": {
+        "id": "e26d74fc19",
+        "headline": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+        "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+        "sourceName": "BBC News World",
+        "sourceLink": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+        "alsoCoveredBy": [],
+        "category": "culture",
+        "region": null,
+        "places": [],
+        "positivity": 0.68,
+        "readTime": 3,
+        "publishedAt": "2026-12-30T17:50:01.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f1/live/a5541d50-0473-11f2-922a-7dfd0ce134df.jpg",
+        "pinned": false,
+        "confidence": 0.32,
+        "why": "positivity 0.68 | confidence 0.32 | + tribute, inspired | - forced"
+      }
+    },
+    {
+      "id": "251be5ebfa",
+      "decision": "",
+      "headline": "'It's a foodie town': 5 of Anthony Bourdain's favourite Vancouver restaurants",
+      "sourceName": "Daily Hive",
+      "link": "https://dailyhive.com/vancouver/anthony-bourdain-vancouver-2026",
+      "positivity": 0.68,
+      "confidence": 0.32,
+      "why": "positivity 0.68 | confidence 0.32 | + favourite, heartwarming, popularity, likes, fresh, celebrates, creative, best, kind, celebrated, beloved, famous, adventure, fan, big, dearly | - hungry, no, stall, stop, dislikes, missed",
+      "story": {
+        "id": "251be5ebfa",
+        "headline": "'It's a foodie town': 5 of Anthony Bourdain's favourite Vancouver restaurants",
+        "summary": "It’s no secret the late and dearly missed Bourdain was a big fan of Vancouver’s incredible food scene. “It’s a restaurant town, it’s a foodie town, it’s a chef town,” Bourdain said in a 2008 episode of his show, No Reservations, during a visit to Vancouver and the surrounding regions.",
+        "sourceName": "Daily Hive",
+        "sourceLink": "https://dailyhive.com/vancouver/anthony-bourdain-vancouver-2026",
+        "alsoCoveredBy": [],
+        "category": "culture",
+        "region": "vancouver",
+        "places": [
+          {
+            "name": "Yaletown",
+            "lat": 49.2754,
+            "lon": -123.1216
+          },
+          {
+            "name": "Commercial Drive",
+            "lat": 49.27,
+            "lon": -123.0696
+          }
+        ],
+        "positivity": 0.68,
+        "readTime": 3,
+        "publishedAt": "2026-12-28T15:00:59.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/08/shutterstock_493416229.jpg?format=auto",
+        "pinned": false,
+        "confidence": 0.32,
+        "why": "positivity 0.68 | confidence 0.32 | + favourite, heartwarming, popularity, likes, fresh, celebrates, creative, best, kind, celebrated, beloved, famous, adventure, fan, big, dearly | - hungry, no, stall, stop, dislikes, missed"
+      }
+    },
+    {
+      "id": "4c7be7c9c2",
+      "decision": "",
+      "headline": "Double Doubles and Apple Fritters top Tim Hortons most ordered items in 2026",
+      "sourceName": "CityNews Montreal",
+      "link": "https://montreal.citynews.ca/2026/12/31/tim-hortons-has-released-its-annual-year-end-list-of-the-most-popular-menu-items-across-canada-in-2026/",
+      "positivity": 0.68,
+      "confidence": 0.31,
+      "why": "positivity 0.68 | confidence 0.31 | + top, popular",
+      "story": {
+        "id": "4c7be7c9c2",
+        "headline": "Double Doubles and Apple Fritters top Tim Hortons most ordered items in 2026",
+        "summary": "Tim Hortons has released its annual year end list of the most popular menu items across Canada in 2026. Based on more than four million daily orders nationwide, the coffee chain says the Original Blend Double Double was the top hot drink of the year, while the Iced Capp led all cold beverages.",
+        "sourceName": "CityNews Montreal",
+        "sourceLink": "https://montreal.citynews.ca/2026/12/31/tim-hortons-has-released-its-annual-year-end-list-of-the-most-popular-menu-items-across-canada-in-2026/",
+        "alsoCoveredBy": [
+          {
+            "name": "CityNews Calgary",
+            "link": "https://calgary.citynews.ca/2026/12/31/tim-hortons-has-released-its-annual-year-end-list-of-the-most-popular-menu-items-across-canada-in-2026/"
+          }
+        ],
+        "category": "community",
+        "region": null,
+        "places": [],
+        "positivity": 0.68,
+        "readTime": 1,
+        "publishedAt": "2026-12-31T16:32:00.000Z",
+        "digestDate": "2026-12-31",
+        "image": null,
+        "pinned": false,
+        "confidence": 0.31,
+        "why": "positivity 0.68 | confidence 0.31 | + top, popular"
+      }
+    },
+    {
+      "id": "a4c3a77514",
+      "decision": "",
+      "headline": "What this Prairie province’s strong harvest means for farmers in 2027",
+      "sourceName": "CP24",
+      "link": "https://www.cp24.com/news/canada/2026/12/31/how-saskatchewans-strong-crop-production-could-shape-farmers-fortunes-in-2027/",
+      "positivity": 0.68,
+      "confidence": 0.3,
+      "why": "positivity 0.68 | confidence 0.3 | + strong, growing",
+      "story": {
+        "id": "a4c3a77514",
+        "headline": "What this Prairie province’s strong harvest means for farmers in 2027",
+        "summary": "Despite a waterlogged growing season, Saskatchewan farmers saw the third-highest crop production year on record, according to new numbers from the province.",
+        "sourceName": "CP24",
+        "sourceLink": "https://www.cp24.com/news/canada/2026/12/31/how-saskatchewans-strong-crop-production-could-shape-farmers-fortunes-in-2027/",
+        "alsoCoveredBy": [],
+        "category": "community",
+        "region": "toronto",
+        "places": [],
+        "positivity": 0.68,
+        "readTime": 3,
+        "publishedAt": "2026-12-31T07:33:54.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://www.cp24.com/resizer/v2/TANXW6QZLFEXTPRM4Y6RI2GTBM.jpeg?auth=f1ba59508eb340ff6303c4f6036110c45bc0f01e4eb40111b496aa8a4b748d42&smart=true&width=1920&height=1080",
+        "pinned": false,
+        "confidence": 0.3,
+        "why": "positivity 0.68 | confidence 0.3 | + strong, growing"
+      }
+    },
+    {
+      "id": "d05e1ab8c1",
+      "decision": "",
+      "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "sourceName": "BBC News World",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "positivity": 0.67,
+      "confidence": 0.3,
+      "why": "positivity 0.67 | confidence 0.3 | + like, big, spirit | - apologises",
+      "story": {
+        "id": "d05e1ab8c1",
+        "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+        "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+        "sourceName": "BBC News World",
+        "sourceLink": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+        "alsoCoveredBy": [],
+        "category": "general",
+        "region": null,
+        "places": [],
+        "positivity": 0.67,
+        "readTime": 3,
+        "publishedAt": "2026-12-30T16:27:31.000Z",
+        "digestDate": "2026-12-31",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
+        "pinned": false,
+        "confidence": 0.3,
+        "why": "positivity 0.67 | confidence 0.3 | + like, big, spirit | - apologises"
+      }
+    }
+  ]
+}
